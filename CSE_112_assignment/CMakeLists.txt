@@ -1,0 +1,43 @@
+cmake_minimum_required(VERSION 4.1)
+project(cse102_assignment)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(cse102_assignment main.cpp
+        "chapter_1/Exercies 1.3/Q_1.cpp"
+        "chapter_1/Exercies 1.3/Q_2.cpp"
+        "chapter_1/Exercies 1.3/q_3.cpp"
+        "chapter_1/Exercies 1.4/Q_1.cpp"
+        "chapter_1/Exercies 1.4/Q_2.cpp"
+        "chapter_1/Exercies 1.5/Q_1.cpp"
+        "chapter_1/Exercies 1.5/Q-2.cpp"
+        "chapter_1/Exercies 1.5/Q_3.cpp"
+        "chapter_1/Exercies 1.6/Q_1.cpp"
+        "chapter_1/Exercies 1.6/Q_2.cpp"
+        "chapter_1/Exercies 1.7/Q_1.cpp"
+        "chapter_1/Exercies 1.7/Q_2.cpp"
+        "chapter_1/Exercies 1.7/Q_3.cpp"
+        "chapter_1/Exercies 1.7/Q_4.cpp"
+        "Chapter_2/Exercies 2.0/Q_1.cpp"
+        "Chapter_2/Exercies 2.0/Q_2.cpp"
+        "Chapter_2/Exercies 2.0/Q_3.cpp"
+        "Chapter_2/Exercies 2.0/Q_4.cpp"
+        "Chapter_2/Exercies 2.1/Q_1.cpp"
+        "Chapter_2/Exercies 2.1/Q_2.cpp"
+        "Chapter_2/Exercies 2.1/Q_3.cpp"
+        "Chapter_2/Exercies 2.2/Q-1.cpp"
+        "Chapter_2/Exercies 2.2/Q_2.cpp"
+        "Chapter_2/Exercies 2.2/Q_3.cpp"
+        "Chapter_2/Exercies 2.3/Q-1.cpp"
+        "Chapter_2/Exercies 2.6/Q_1.cpp"
+        "Chapter_2/Exercies 2.6/Q_2.cpp"
+        "Chapter_2/Exercies 2.7/Q_1.cpp"
+        "Chapter_2/Exercies 2.7/Q_3.cpp"
+        "Chapter_3/Exercies 3.1/Q_1.cpp"
+        "Chapter_3/Exercies 3.1/Q_2.cpp"
+        "Chapter_3/Exercies 3.1/Q_3.cpp"
+        "Chapter_3/Exercies 3.2/Q_1.cpp"
+        "Chapter_3/Exercies 3.2/Q_2.cpp"
+        "Chapter_3/Exercies 3.3/Q_2.cpp"
+        "Chapter_3/Exercies 3.3/Q_1.cpp"
+        "Chapter_3/Exercies 3.4/Q_1.cpp")
